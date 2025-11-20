@@ -1,0 +1,7 @@
+We’re thrilled to announce that Visual Studio 2026 is now generally available! This is a moment we’ve built side by side with you. Your feedback has helped shape this release more than any before. Since the introduction of the Insiders Channel in September, more developers have downloaded and tested this preview than any other in Visual Studio’s history.
+
+In the year leading up to this release, we fixed over 5,000 of your reported bugs and implemented 300 feature requests. That’s the most we’ve ever done, and we’re just getting started!
+
+With several performance improvements, a redesigned user experience, and a major leap in AI-driven development, this release is built to help developers focus on what truly matters: creating. Every click, keystroke, and compile is now smoother, faster, and more intuitive – empowering you to turn ideas into code at unprecedented speed.
+
+You know that sinking feeling when lag interrupts your flow? We’ve worked hard to make that a thing of the past. Blazing-fast performance means startup is significantly snappier, and the UI responds so smoothly you’ll barely notice it’s there, cutting hangs by over 50% and giving the IDE a lightweight, effortless vibe, even on massive projects. Whether you’re wrangling enterprise-scale repos or tinkering on smaller codebases, this sets a new bar for getting stuff done.
